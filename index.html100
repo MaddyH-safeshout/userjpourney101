@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SafeShout - A secure youth reporting platform enabling young people to submit confidential reports about concerns such as abuse, online safety, mental health, self-harm, and bullying.">
+    <meta name="keywords" content="youth reporting, safeguarding, mental health support, bullying prevention, anonymous reporting">
+    <meta name="author" content="SafeShout">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SafeShout - Safe Youth Reporting Platform">
+    <meta property="og:description" content="A compassionate digital platform empowering young people to safely report concerns through an intuitive, trauma-informed reporting workflow.">
+    <meta property="og:url" content="https://safeshout.com">
+    
+    <title>SafeShout - Safe Youth Reporting Platform</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+            margin: 2rem;
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #4f46e5;
+            margin-bottom: 1rem;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #6b7280;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .feature {
+            padding: 1.5rem;
+            border: 2px solid #f3f4f6;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+        
+        .feature:hover {
+            border-color: #4f46e5;
+            transform: translateY(-2px);
+        }
+        
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-title {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+        
+        .feature-desc {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+        
+        .cta-button {
+            background: #4f46e5;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 2rem;
+        }
+        
+        .cta-button:hover {
+            background: #4338ca;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.3);
+        }
+        
+        .crisis-banner {
+            background: #fef2f2;
+            border-left: 4px solid #ef4444;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+        
+        .crisis-text {
+            color: #dc2626;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                margin: 1rem;
+                padding: 2rem;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="crisis-banner">
+            <div class="crisis-text">
+                🚨 In Crisis? Call Emergency Services (999) or PAPYRUS Prevention of Young Suicide (0800 068 4141) for immediate help. Text HOPELINEUK to 88247.
+            </div>
+        </div>
+        
+        <div class="logo">🛡️ SafeShout</div>
+        <div class="tagline">
+            A compassionate digital platform empowering young people to safely report concerns through an intuitive, trauma-informed reporting workflow.
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🔒</div>
+                <div class="feature-title">Secure & Anonymous</div>
+                <div class="feature-desc">Report concerns anonymously or create a secure account for tracking submissions</div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">📱</div>
+                <div class="feature-title">Mobile-Responsive</div>
+                <div class="feature-desc">Works seamlessly on all devices with an intuitive, trauma-informed design</div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🗺️</div>
+                <div class="feature-title">Location Mapping</div>
+                <div class="feature-desc">Interactive maps for precise location reporting with privacy controls</div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">📎</div>
+                <div class="feature-title">File Upload</div>
+                <div class="feature-desc">Securely upload images, audio, and video evidence with comprehensive privacy protection</div>
+            </div>
+        </div>
+        
+        <a href="/app" class="cta-button">Start Secure Reporting</a>
+        
+        <div style="margin-top: 2rem; color: #6b7280; font-size: 0.9rem;">
+            <p><strong>Report Categories:</strong> Abuse, Online Safety, Mental Health, Self-Harm, Bullying</p>
+            <p><strong>Report Types:</strong> Self-concern, Concern for someone else, Community concern</p>
+        </div>
+    </div>
+</body>
+</html>
